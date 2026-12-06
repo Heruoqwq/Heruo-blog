@@ -4,7 +4,8 @@
 
 ## 使用
 
-- 博客： https://heruoqwq.github.io/Heruo-blog/
+- 独立博客： https://heruoqwq.github.io/Heruo-blog/blog/
+- Heruo OJ： https://heruoqwq.github.io/Heruo-blog/
 - 注册：点击「注册」，填写用户名、密码和确认密码。用户名以字母开头，包含 3–24 位字母、数字或下划线；密码 8–200 位。
 - 登录：使用用户名或账号 ID。注册后自动登录。
 - Heruo：ID 为 **1**，用户名 **heruo**，身份为超级管理员，密码沿用原有管理密码。
@@ -46,6 +47,8 @@ pnpm test
 pnpm run build:github
 pnpm run build
 ```
+
+独立博客入口位于 `github/blog/`，沿用 Heruo OJ 的文章与账号 API。只修改博客时，可运行 `pnpm run build:blog` 并提交 `docs/blog/`。
 
 修改前端后运行 `pnpm run build:github`，提交更新后的 `docs/`。文件存储绑定为 `BUCKET`（R2），结构化数据绑定为 `DB`（D1）。后台源代码位于 `app/server/api.ts`，数据库 schema 位于 `db/schema.ts`，迁移位于 `drizzle/`。配套服务使用 Sites 的发布流程部署，GitHub Pages 本身不运行服务端代码。
 
