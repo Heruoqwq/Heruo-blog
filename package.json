@@ -14,8 +14,7 @@
     "db:generate": "drizzle-kit generate",
     "typecheck": "tsc --noEmit",
     "test": "node --test tests/*.test.mjs",
-    "build:github": "vite build --config vite.github.config.mts && node scripts/finish-github.mjs && pnpm run build:blog",
-    "build:blog": "vite build --config vite.blog.config.mts"
+    "build:github": "vite build --config vite.github.config.mts && node scripts/finish-github.mjs"
   },
   "dependencies": {
     "@base-ui/react": "^1.7.0",
